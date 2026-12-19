@@ -1,0 +1,13 @@
+Source branch: dev
+Commit: 0233daf94d71befd4ca4a27ac482ca6a09a5240b
+Commit subject: ต้องการแก้ #sym:YearView ให้แสดง Custom Painter ในวันที่ #sym:outsideBuilder ด้วย ให้เหมือนที่แสดงวันปกติของเดือน ช่วยแก้โปรแกรมให้เหมาะสมและถูกต้อง
+Build name: 2026.12.19
+Build number: 20
+Release time: 2026-12-19 17:18:11 ICT
+
+## Change details
+- Commit: [`0233daf94d71`](https://github.com/kshark403/satang350/commit/0233daf94d71befd4ca4a27ac482ca6a09a5240b)
+- Branch: `dev`
+- Subject: ต้องการแก้ #sym:YearView ให้แสดง Custom Painter ในวันที่ #sym:outsideBuilder ด้วย ให้เหมือนที่แสดงวันปกติของเดือน ช่วยแก้โปรแกรมให้เหมาะสมและถูกต้อง
+- Changed files:
+- `M`: `lib/presentation/calendar/page/year_view.dart`
